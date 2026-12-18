@@ -4,7 +4,7 @@
 - Subtitle (30 max): Design Challenge Coins (23)
 - Keywords (100 max, no spaces after commas, no duplication with name/subtitle):
   challenge coin,unit coin,retirement coin,custom coin,mint,emblem,medallion,crew gift,service coin
-- Price: USD 0.99 paid upfront, no IAP (parity with Play; iOS never sold free)
+- Price: FREE (Jim's pricing ruling 2026-12-18 — free on both platforms; revenue on physical coin orders via the ShiftWorx store hand-off; no IAP)
 - Category: Lifestyle (primary)
 - Description: the Play full description (release/v1.0/listing/full-description.txt
   in the Android tree) carries over; above-the-fold hook = first paragraph.
