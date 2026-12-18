@@ -24,3 +24,5 @@ proven cardforge-ios twin (same lineage as the 45-app Play-port cohort).
   SUCCESS** (GitHub Actions API read-back 2026-12-18).
 - **State:** BUILDING — queued behind the ASC declarations gate
   (ios-port-queue.md row 51). No ASC record, nothing submitted.
+
+- **CI after 2026-12-18 pricing-ruling resync:** run 50356229589 — **completed / SUCCESS** (GitHub Actions API read-back 2026-12-18).
